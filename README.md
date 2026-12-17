@@ -242,7 +242,11 @@ curl -X POST http://localhost:8000/api/recommendations/analyze \
 
 ## 🌐 Project Website
 
-\<p align="center">   \<a href="[https://sites.google.com/kletech.ac.in/devops68/home](https://sites.google.com/kletech.ac.in/devops68/home)">     \<strong>Visit AgriSmart Project Website ↗\</strong>   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://sites.google.com/kletech.ac.in/devops68/home](https://sites.google.com/kletech.ac.in/devops68/home)">
+&#x20;   \<strong>Visit AgriSmart Project Website ↗\</strong>
+&#x20; \</a>
+\</p>
 
 ## 👩‍💻 Project Author
 
