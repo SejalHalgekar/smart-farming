@@ -1,26 +1,26 @@
 # 🌱 AgriSmart — Smart Farming Web Application
 
-\<p align="center">
-&#x20; \<strong>An AI-powered agricultural decision support system for smarter, sustainable and data-driven farming.\</strong>
-\</p>
+<p align="center">
+  <strong>An AI-powered agricultural decision support system for smarter, sustainable and data-driven farming.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="assets/agri-hero.jpeg" width="420" alt="AgriSmart"/>
-\</p>
+<p align="center">
+  <img src="assets/agri-hero.jpeg" width="420" alt="AgriSmart"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge\&logo=jenkins\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge\&logo=ansible\&logoColor=white)"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white"/>
+</p>
 
 ---
 
@@ -32,22 +32,22 @@ It provides recommendations for crop selection, fertilizer planning, irrigation 
 
 The project focuses on sustainable farming, efficient water usage and improved agricultural productivity.
 
-\<p align="center">
-&#x20; \<img src="assets/growth-stages.webp" width="45%" alt=""/>
-&#x20; \<img src="assets/sustainable-farming.webp" width="45%" alt=""/>
-\</p>
+<p align="center">
+  <img src="assets/growth-stages.webp" width="45%" alt=""/>
+  <img src="assets/sustainable-farming.webp" width="45%" alt=""/>
+</p>
 
 ## 🚀 Features
 
-| Feature                | Description                                                                                         |
-| ---------------------- | --------------------------------------------------------------------------------------------------- |
-| **Farm Input Form**    | Collects soil type, season, temperature, water availability and land size.                          |
-| **Crop AI Engine**     | Uses weighted multi-factor scoring across 15+ crops.                                                |
-| **Fertilizer Advisor** | Provides NPK ratios, organic options and soil amendments per crop.                                  |
-| **Irrigation Planner** | Generates weekly schedules, daily water estimates and conservation tips.                            |
-| **Weather Insights**   | Provides rainfall alerts and heat/frost warnings using Open-Meteo.                                  |
-| **History Database**   | PostgreSQL stores farmers, inputs and recommendation history.                                       |
-| **Roadmap**            | Extensible architecture for disease detection, market prices, multilingual support and IoT sensors. |
+| Feature | Description |
+|---|---|
+| **Farm Input Form** | Collects soil type, season, temperature, water availability and land size. |
+| **Crop AI Engine** | Uses weighted multi-factor scoring across 15+ crops. |
+| **Fertilizer Advisor** | Provides NPK ratios, organic options and soil amendments per crop. |
+| **Irrigation Planner** | Generates weekly schedules, daily water estimates and conservation tips. |
+| **Weather Insights** | Provides rainfall alerts and heat/frost warnings using Open-Meteo. |
+| **History Database** | PostgreSQL stores farmers, inputs and recommendation history. |
+| **Roadmap** | Extensible architecture for disease detection, market prices, multilingual support and IoT sensors. |
 
 ## 🏗️ Architecture
 
@@ -61,14 +61,14 @@ The application is organized into separate frontend, backend, database and deplo
 
 ## 🛠️ Technology Stack
 
-| Category        | Technologies                       |
-| --------------- | ---------------------------------- |
-| Frontend        | Next.js 15, React 19, Tailwind CSS |
-| Backend         | Python, FastAPI, SQLAlchemy        |
-| Database        | PostgreSQL                         |
-| DevOps          | Docker Compose, Jenkins, Ansible   |
-| Cloud           | AWS EC2                            |
-| Version Control | Git, GitHub                        |
+| Category | Technologies |
+|---|---|
+| Frontend | Next.js 15, React 19, Tailwind CSS |
+| Backend | Python, FastAPI, SQLAlchemy |
+| Database | PostgreSQL |
+| DevOps | Docker Compose, Jenkins, Ansible |
+| Cloud | AWS EC2 |
+| Version Control | Git, GitHub |
 
 ## 📁 Project Structure
 
@@ -131,11 +131,11 @@ docker compose up --build
 
 ### 4. Access the Application
 
-| Service           | URL                                                      |
-| ----------------- | -------------------------------------------------------- |
-| Web UI            | [http://localhost:3000](http://localhost:3000)           |
-| Backend API       | [http://localhost:8000](http://localhost:8000)           |
-| API Documentation | [http://localhost:8000/docs](http://localhost:8000/docs) |
+| Service | URL |
+|---|---|
+| Web UI | http://localhost:3000 |
+| Backend API | http://localhost:8000 |
+| API Documentation | http://localhost:8000/docs |
 
 ## 💻 Local Development
 
@@ -242,11 +242,11 @@ curl -X POST http://localhost:8000/api/recommendations/analyze \
 
 ## 🌐 Project Website
 
-\<p align="center">
-&#x20; \<a href="[https://sites.google.com/kletech.ac.in/devops68/home](https://sites.google.com/kletech.ac.in/devops68/home)">
-&#x20;   \<strong>Visit AgriSmart Project Website ↗\</strong>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://sites.google.com/kletech.ac.in/devops68/home">
+    <strong>Visit AgriSmart Project Website ↗</strong>
+  </a>
+</p>
 
 ## 👩‍💻 Project Author
 
@@ -257,4 +257,8 @@ curl -X POST http://localhost:8000/api/recommendations/analyze \
 
 ---
 
-\<p align="center">   \<strong>Growing a smarter and more sustainable future with technology. 🌱\</strong>   \<br/>   ⭐ If you found this project useful, consider giving it a star! \</p>
+<p align="center">
+  <strong>Growing a smarter and more sustainable future with technology. 🌱</strong>
+  <br/>
+  ⭐ If you found this project useful, consider giving it a star!
+</p>
